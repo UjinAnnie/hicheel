@@ -1,0 +1,65 @@
+body{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+   
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    margin-top: 400px;
+
+
+}
+.container{
+    background-color: pink;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba (0, 0,0,0.1);
+    text-align: center;
+
+}
+h1 {
+    color: black;
+    margin-bottom: 20px;
+      font-family: monospace;
+      
+}
+
+#display {
+    font-size: 3em;
+    font-family: monospace;
+    margin-bottom: 30px;
+    color: purple;
+}
+
+.controls button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: monospace;
+   
+}
+
+
+#startBtn {
+    background-color: aliceblue;
+    color: black;
+}
+
+#pauseBtn {
+    background-color: aliceblue;
+    color: black;
+}
+
+#stopBtn {
+    background-color: aliceblue;
+    color: black;
+}

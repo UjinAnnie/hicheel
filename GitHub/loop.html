@@ -1,0 +1,186 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html><meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+  </head>
+  <body>
+    <div class="columns mt-6">
+      <div class="column is-half is-offset-one-quarter">
+        <div class="mb-4">
+          <div class="buttons">
+            <button class="button is-primary is-light" onclick="Numbers() ;">
+              1-ээс n хүртэлх тоонуудыг хэвлэ
+            </button>
+            <button class="button is-link is-light" onclick="printNumbers();">
+              1-ээс n хүртэлх тэгш тоог хэвлэ
+            </button>
+            <button class="button is-info is-light" onclick="sumOfNnumbers();">
+              1-ээс n хүртэлх тоонуудын нийлбэрийг ол
+            </button>
+            <button
+              class="button is-success is-light"
+              onclick="sumOfOddNumbers();"
+            >
+              1-ээс n хүртэлх сондгой тоонуудын нийлбэрийг ол.
+            </button>
+            <button
+              class="button is-warning is-light"
+              onclick="multipleOfNumbers();"
+            >
+              n тооны үржвэрийн хүрд хэвлэ ж: input:5 1x5=5 2x5=10 3x5=15 4x5=20
+              5x5=25 6x5=30 7x5=35 8x5=40 9x5=45
+            </button>
+            <button
+              class="button is-danger is-light"
+              onclick="rockPaperScissors();"
+            >
+              Rock Paper Scissors
+            </button>
+            <button class="button is-success is-light" onclick="score();">
+              Score
+            </button>
+            <button class="button is-primary is-light" onclick="calc();">
+              Calc
+            </button>
+            <button class="button is-danger is-light" onclick="day();">
+              Week day
+            </button>
+            <button class="button is-link is-light" onclick="leap();">
+              Leap year
+            </button>
+            <button class="button is-primary is-light" onclick="triangle();">
+              Triangle checker
+            </button>
+            <button class="button is-warning is-light" onclick="clock();">
+              Clock converter
+            </button>
+            <button class="button is-info is-light" onclick=" month();">
+              Month days
+            </button>
+            <button class="button is-success is-light" onclick=" atm() ;">
+              ATM withdrawal
+            </button>
+            <button class="button is-success is-light" onclick="reward();">
+              Reward
+            </button>
+            <button class="button is-warning is-light" onclick="sales();">
+              Sales
+            </button>
+          </div>
+          <article class="message">
+            <pre class="message-body" id="result"></pre>
+          </article>
+        </div>
+      </div>
+    </div>
+    <script>
+      // 1-ээс n хүртэлх тоонуудыг хэвлэ
+      let output = " ";
+
+      //   let counter = 1;
+      //   const n = prompt("1-ээс n хүртэлх тоонуудыг хэвлэ");
+      //   while (counter <= n) {
+      //     console.log(counter);
+      //     counter = counter + 1;
+      //   }
+      function print() {
+        document.getElementById("result").innerText = output;
+      }
+      //   1-ээс n хүртэлх тоонуудыг хэвлэ
+      function Numbers() {
+        let input = prompt("N toog oruulna uu? ");
+        let n = Number(input);
+
+        for (let i = 1; i <= n; i += 1) {
+          output = output + " " + i;
+        }
+        print();
+      }
+
+      //   1-ээс n хүртэлх тэгш тоог хэвлэ
+    //   let input = 1;
+    //   let number = Number(input);
+    //   let even = prompt("1-ээс n хүртэлх тэгш тоог хэвлэ");
+    //   while (1 <= even) {
+    //     if (even % 2 == 0) {
+    //       console.log(input);
+    //     } else {
+    //       console.log("not even");
+
+    //   function printNumbers() {
+    //     let input = prompt("N toog oruulna uu ?");
+    //     let n = Number(input);
+
+    //     for (let i = 0; i <= n; i += 2) {
+    //       output = output + " " + i;
+    //     }
+    //     print();
+    //   }
+
+      //1-ээс n хүртэлх тоонуудын нийлбэрийг ол
+
+      function sumOfNnumbers() {
+        let input = prompt("N toog oruulna uu?");
+        let n = Number(input);
+        let sum = 0;
+        for (let i = 0; i <= n; i++) {
+          sum += i;
+          output = output = " " + sum;
+        }
+        print();
+      }
+      //   1-ээс n хүртэлх сондгой тоонуудын нийлбэрийг ол.
+
+      function sumOfOddNumbers() {
+        let input = prompt("N toog oruulna uu?");
+        let n = Number(input);
+        let sum = 0;
+        for (let i = 1; i <= n; i += 2) {
+          sum += i;
+          output = output = " " + sum;
+        }
+        print();
+      }
+      // n тооны үржвэрийн хүрд хэвлэ ж: input:5 1x5=5 2x5=10 3x5=15 4x5=20 5x5=25 6x5=30 7x5=35 8x5=40 9x5=45
+      function multipleOfNumbers() {
+        let number = prompt("N toog oruulna uu?");
+        let n = Number(number);
+
+        for (let i = 1; i <= 10; i++) {
+          //   console.log(i * n);
+          output = " " + i * n;
+        }
+        print();
+      }
+
+      //   1x5=5 2x5=10 3x5=15 4x5=20 5x5=25 6x5=30 7x5=35 8x5=40 9x5=45
+
+      // Тоо хэдэн оронтойг тоолох програм бич.
+      // Эхний болон сүүлийн оронг ол
+      // Эхний ба сүүлийн оронгийн нийлбэрийг ол
+      // Эхний ба сүүлийн оронг солих програм бич.
+      // Цифэрүүдийн нийлбэрийг олох програм бич.
+      // Тоо урвуу дарааллаар хэвлэх програм бич.(ж: 123 → 321).
+      // Тоо бүрийн давтамжийг тооцох програм бич. (ж: 113334 -> 1:2ш,2:0ш,3:3ш,4:1ш,5:0ш...)
+      // Тооны зэргийг олох програм бич. (ж: Тоо:2, Зэрэг:4, Үр дүн: 16 )
+      // Факториал олох програм бич.
+      // Хамгийн их ерөнхий хуваагч (HCF) олох програм бич.
+      // Хамгийн бага ерөнхий хуваагдагч (LCM) олох програм бич.
+    </script>
+  </body>
+</html>
